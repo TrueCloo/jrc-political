@@ -7,11 +7,10 @@
     "secondary_button": "See services",
     "audience_label": "Who I work with",
     "audience": [
-      "First-time candidates",
-      "Incumbents",
-      "Returning candidates",
-      "Grassroots organizations",
-      "Campaign teams"
+      "First-time Candidates",
+      "Elected Officials",
+      "Clubs and Organizations",
+      "Campaign Teams"
     ],
     "show_consult_box": true,
     "consult_title": "Your free consultation",
