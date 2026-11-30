@@ -42,6 +42,14 @@
       "body": "Every campaign needs a clear purpose, a message that resonates, and a plan that delivers. Joanna brings more than a decade of Texas campaign experience, combining hands-on political strategy with a background in journalism, higher education, and corporate communications to help candidates connect with voters, fundraise, and lead with confidence—from campaign launch through Election Day and beyond. Our team will work alongside your team and trusted strategic partners to bring the right people, resources, and expertise together for the best possible outcome.",
       "facts": [
         {
+          "value": "Years Active",
+          "label": "10+"
+        },
+        {
+          "value": "Campaigns Advised",
+          "label": "Local | State"
+        },
+        {
           "value": "Primary Location",
           "label": "Dallas | Austin"
         }
