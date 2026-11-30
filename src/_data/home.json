@@ -133,7 +133,7 @@
     },
     {
       "type": "quote",
-      "quote": "[A short quote from a past client about working with Joanna. One or two sentences works best.]",
+      "quote": "Professional, organized and ready to ",
       "name": "[Client Name]",
       "title": "[Title or Campaign]"
     },
@@ -145,7 +145,7 @@
       "intro": "Tell me a little about your campaign and I'll follow up to set up a free consultation.",
       "topics": [
         "Running for office",
-        "A ballot measure",
+        "Already elected",
         "An advocacy group",
         "Something else"
       ],
