@@ -69,8 +69,8 @@
             "Race and district analysis",
             "Vote goal and targeting",
             "Budget and timeline",
-            "Strategic partners",
-            "Vendor management"
+            "Strategic partner identification",
+            "Vendor and consultant management"
           ]
         },
         {
@@ -80,17 +80,19 @@
             "Core message and talking points",
             "Press releases and media outreach",
             "Mail and digital content",
-            "Social media content and strategy"
+            "Social media content and strategy",
+            "Earned media and public relations"
           ]
         },
         {
           "title": "Candidate Coaching",
           "text": "Preparation for the moments that decide races: debates, forums, endorsement interviews, and tough questions.",
           "points": [
-            "Debate and forum prep",
+            "Debate and forum preparation ",
             "Interview and media training",
             "Stump speech development",
-            "Presence and messaging"
+            "Public speaking and presentation",
+            "Candidate presence and messaging"
           ]
         },
         {
@@ -98,15 +100,33 @@
           "text": "Hands-on support that keeps the plan moving week to week, so you can focus on meeting voters.",
           "points": [
             "Field and volunteer planning",
-            "Fundraising call time structure",
-            "Weekly check-ins and tracking"
+            "Fundraising and call time structure",
+            "Campaign calendar and timeline management",
+            "Weekly check-ins and progress tracking",
+            "Team and vendor coordination"
           ]
         },
         {
-          "title": "Governing Services"
+          "title": "Governing Services",
+          "text": "The work doesn't stop when the votes are counted. I help newly elected officials make the transition from candidate to officeholder, build relationships, and establish a clear plan for their first months in office.",
+          "points": [
+            "Transition planning and strategy",
+            "Legislative session preparation",
+            "Constituent communications",
+            "Stakeholder and community outreach",
+            "Fundraising and donor management"
+          ]
         },
         {
-          "title": "Thought Leadership"
+          "title": "Thought Leadership",
+          "text": "Build a public voice and brand that extends beyond the campaign. We help elected officials and public leaders communicate their ideas, establish expertise, and shape the conversations that matter to their communities.",
+          "points": [
+            "Op-eds and editorial writing",
+            "Speeches and public remarks",
+            "Newsletters and regular communications",
+            "Public profile and personal brand development",
+            "Media opportunities and earned media"
+          ]
         }
       ]
     },
@@ -133,7 +153,7 @@
     },
     {
       "type": "quote",
-      "quote": "Professional, organized and ready to ",
+      "quote": "Professional, organized, and ready",
       "name": "[Client Name]",
       "title": "[Title or Campaign]"
     },
